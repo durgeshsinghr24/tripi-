@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A First-Timer's Guide to Trekking in Manali | Tripifive Blog</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* Re-using your custom CSS for consistent branding and effects */
+        html { scroll-behavior: smooth; }
+        body { box-sizing: border-box; font-family: 'Inter', sans-serif; }
+        
+        :root {
+            --color-brand-primary: #ea580c; /* orange-600 */
+            --color-brand-secondary: #dc2626; /* red-600 */
+        }
+        
+        .blog-content h2 {
+            /* Adjusted for better mobile reading: text-2xl on mobile, text-3xl on desktop */
+            @apply text-2xl sm:text-3xl font-bold text-gray-900 mt-8 mb-4 border-l-4 border-red-600 pl-4 font-['Playfair_Display'];
+        }
+
+        .blog-content p, .blog-content ul {
+            @apply text-base sm:text-lg text-gray-700 mb-6 leading-relaxed;
+        }
+
+        .blog-content ul {
+            @apply list-disc list-inside ml-4 space-y-2;
+        }
+
+    </style>
+</head>
+<body class="min-h-full bg-gray-50">
+
+      <header class="bg-white/90 backdrop-blur-sm shadow-md sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+            <a href="index.html" class="text-3xl font-extrabold text-brand-primary">
+                     <img src="assets/LOGO12.png" alt="logo" class="h-14 w-auto mx-auto">
+            </a>
+            <a href="index.html" class="text-brand-dark hover:text-brand-primary font-medium flex items-center transition-colors">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor">
+                    <path fill-rule="evenodd" d="M9.707 16.707a1 1 0 01-1.414 0l-6-6a1 1 0 010-1.414l6-6a1 1 0 011.414 1.414L5.414 9H17a1 1 0 110 2H5.414l4.293 4.293a1 1 0 010 1.414z" clip-rule="evenodd" />
+                </svg>
+                Back to All Trips
+            </a>
+        </div>
+    </header>
+    
+    <div id="mobile-menu" class="fixed inset-0 bg-white z-[99] hidden flex-col p-6 space-y-6 md:hidden">
+        <div class="flex justify-between items-center mb-4">
+            <img src="assets/LOGO12.png" alt="logo" class="h-14 w-auto">
+            <button id="close-menu-button" class="p-2 rounded-md text-gray-700 hover:text-red-600 focus:outline-none focus:ring-2 focus:ring-red-600 transition-colors">
+                <i class="fas fa-times text-2xl"></i>
+            </button>
+        </div>
+        
+        <a href="index.html#home" class="text-xl font-semibold text-gray-800 hover:text-orange-600 block py-3 border-b border-gray-100">Home</a> 
+        <a href="index.html#packages" class="text-xl font-semibold text-gray-800 hover:text-orange-600 block py-3 border-b border-gray-100">Tour Packages</a> 
+        <a href="blog.html" class="text-xl font-bold text-orange-600 block py-3 border-b border-orange-600">Blog</a>
+        <a href="index.html#contact" class="text-xl font-semibold text-gray-800 hover:text-orange-600 block py-3">Contact</a> 
+        
+        <hr class="mt-8">
+        <a href="index.html" class="text-red-600 hover:text-red-700 font-medium flex items-center transition-colors text-lg">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor">
+                <path fill-rule="evenodd" d="M9.707 16.707a1 1 0 01-1.414 0l-6-6a1 1 0 010-1.414l6-6a1 1 0 011.414 1.414L5.414 9H17a1 1 0 110 2H5.414l4.293 4.293a1 1 0 010 1.414z" clip-rule="evenodd" />
+            </svg>
+            Back to All Trips
+        </a>
+
+    </div>
+
+
+    <main class="py-10 sm:py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-4 gap-12">
+                
+                <article class="lg:col-span-3">
+                    
+                    <header class="mb-8">
+                        <span class="text-sm font-semibold text-red-600 mb-2 block">ADVENTURE / HIMALAYAS</span>
+                        <h1 class="text-4xl sm:text-5xl md:text-6xl font-extrabold text-gray-900 mb-4 leading-tight font-['Playfair_Display']">
+                            A First-Timer's Guide to Trekking in Manali
+                        </h1>
+                        <div class="flex flex-wrap text-sm text-gray-500 space-x-4">
+                            <span><i class="fas fa-user-circle mr-1"></i> By Tripifive Experts</span>
+                            <span><i class="fas fa-calendar-alt mr-1"></i> Oct 28, 2025</span>
+                            <span><i class="fas fa-clock mr-1"></i> 8 min read</span>
+                        </div>
+                    </header>
+
+                    <figure class="mb-10 rounded-xl overflow-hidden shadow-2xl">
+                        <img src="assets/1.jpg" 
+                             alt="Trekker hiking through a valley in Manali" class="w-full h-auto object-cover max-h-[400px] sm:max-h-[500px]">
+                        <figcaption class="text-xs sm:text-sm text-center text-gray-500 py-3 bg-gray-100">
+                            The stunning views awaiting you on the trails around Manali.
+                        </figcaption>
+                    </figure>
+
+                    <div class="blog-content">
+                        <p class="text-base sm:text-xl font-medium text-gray-800">
+                            Manali is the gateway to some of the most spectacular trekking routes in the Indian Himalayas. If you're ready for an adventure but don't know where to start, this guide is for you! We cover everything a first-timer needs to know to plan and enjoy their first trek in the stunning mountains surrounding Manali.
+                        </p>
+
+                        <h2>The Best Beginner Treks near Manali</h2>
+                        <p>
+                            For first-timers, it's essential to choose a trek that balances stunning scenery with manageable difficulty. Here are two fantastic options:
+                        </p>
+                        <p class="font-semibold text-gray-900">Beas Kund Trek (3-4 Days)</p>
+                        <p>
+                            This is a classic short trek that takes you to the source of the River Beas. It's relatively easy, offers incredible views of the Dhauladhar range, and is perfect for acclimatization before attempting longer routes.
+                        </p>
+                        <p class="font-semibold text-gray-900">Bhrigu Lake Trek (2-3 Days)</p>
+                        <p>
+                            A slightly steeper but shorter trek, Bhrigu Lake offers breathtaking high-altitude meadow views. It's renowned for its spiritual significance and the stunning, clear lake at the summit.
+                        </p>
+
+                        <h2>Essential Gear Checklist for Manali Trekking</h2>
+                        <p>
+                            Proper gear is crucial for a safe and comfortable experience. You can rent much of this in Manali, but key items should be purchased beforehand:
+                        </p>
+                        <ul>
+                            <li>Sturdy, waterproof trekking shoes (broken in before you go!).</li>
+                            <li>Layers of clothing: Thermals, fleece, and a waterproof/windproof jacket.</li>
+                            <li>UV protection: Sunglasses, sun hat, and high-SPF sunscreen.</li>
+                            <li>First aid kit: Basic medicines, band-aids, and pain relievers.</li>
+                            <li>Headlamp or flashlight (essential for camps).</li>
+                        </ul>
+
+                        <h2>When to Go: Picking the Best Time for a Manali Trek</h2>
+                        <p>
+                            The best trekking seasons for the Manali region are:
+                        </p>
+                        <ul>
+                            <li>Summer (May to June): Pleasant weather, rhododendrons blooming, and easy access to trails. Ideal for beginners.</li>
+                            <li>Post-Monsoon (September to October): Clear skies, crisp air, and stunning views of the snow-capped peaks. The best time for photography.</li>
+                        </ul>
+                        <p>
+                            Avoid the monsoon season (July and August) due to landslides and slippery trails, and deep winter (December to March) unless you are an experienced snow trekker.
+                        </p>
+
+                        <h2>Safety and Permits for First-Time Trekkers</h2>
+                        <p>
+                            Always trek with a registered guide or a group, especially as a beginner. Guides know the routes, weather patterns, and emergency procedures. Also, ensure you obtain the necessary forest permits from the local forest department before starting your journey. Tripifive packages always include certified guides and all required permits.
+                        </p>
+
+                        <p>
+                            Ready to take your first steps into the majestic Himalayas? Contact Tripifive today to book your guided, all-inclusive trekking adventure in Manali!
+                        </p>
+                    </div>
+
+                    <div class="mt-12 pt-6 border-t border-gray-200 flex flex-col sm:flex-row items-start sm:items-center justify-between space-y-4 sm:space-y-0">
+                        <div class="flex items-center space-x-4">
+                            <div class="w-14 h-14 sm:w-16 sm:h-16 bg-orange-200 rounded-full flex items-center justify-center text-orange-700 text-xl sm:text-2xl"><i class="fas fa-feather-alt"></i></div>
+                            <div>
+                                <p class="font-bold text-gray-900">Tripifive Experts</p>
+                                <p class="text-xs sm:text-sm text-gray-500">Curating unforgettable Indian journeys and destination guides.</p>
+                            </div>
+                        </div>
+                        <div class="flex space-x-3 text-xl sm:text-2xl">
+                            <a href="https://www.facebook.com/people/Tripifive-Tours/61552902544000/" class="text-gray-400 hover:text-orange-600"><i class="fab fa-facebook-square"></i></a>
+                            <a href="https://www.instagram.com/tripifive/" class="text-gray-400 hover:text-orange-600"><i class="fab fa-instagram-square"></i></a>
+                        </div>
+                    </div>
+
+                </article>
+
+                <aside class="lg:col-span-1 space-y-8 mt-8 lg:mt-0 sticky top-20 h-fit"> 
+                    
+                    <div class="bg-red-100 p-6 rounded-2xl shadow-lg border-l-4 border-red-500">
+                        <i class="fas fa-hiking text-3xl text-red-600 mb-3"></i>
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Join our Manali Trekking Group!</h3>
+                        <p class="text-gray-700 mb-4 text-sm">We handle guides, permits, and equipment for a stress-free Himalayan adventure.</p>
+                        <a href="himachal.html" class="inline-block bg-red-500 text-white font-semibold px-4 py-2 rounded-lg hover:bg-red-600 transition-colors text-sm">
+                            View Trekking Packages
+                        </a>
+                    </div>
+
+                    <div class="bg-white p-6 rounded-2xl shadow-lg">
+                        <h3 class="text-xl font-bold text-gray-900 mb-4 border-b pb-2">More Guides</h3>
+                        <ul class="space-y-4 text-sm">
+                            <li><a href="rajblog.html" class="text-gray-700 hover:text-orange-600 block">Exploring the Majestic Forts of Rajasthan</a></li>
+                            <li><a href="goablog.html" class="text-gray-700 hover:text-orange-600 block">Beyond the Beaches: Discovering Goa's Hidden Gems</a></li>
+                            <li><a href="manali.html" class="text-gray-700 hover:text-orange-600 block">A First-Timer's Guide to Trekking in Manali</a></li>
+                        </ul>
+                    </div>
+                    
+                </aside>
+                
+            </div>
+        </div>
+    </main>
+
+<footer id="footer" class="bg-gray-900 text-white py-16">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+   <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+    <div class="col-span-1 md:col-span-2">
+     <div class="flex items-center space-x-3 mb-6">
+       <i class="fas fa-plane-departure text-2xl text-orange-400"></i> 
+       <span id="footer-company-name" class="text-2xl font-bold">Tripifive</span>
+     </div>
+     <p class="text-gray-300 mb-6 max-w-md">Creating unforgettable travel experiences for adventurers across India. Your journey begins with us.</p>
+     <div class="flex space-x-4">
+        <a href="#" class="w-10 h-10 bg-orange-600 rounded-full flex items-center justify-center hover:bg-orange-700 transition-colors"> <i class="fab fa-facebook-f"></i> </a> 
+        <a href="https://www.instagram.com/tripifive/" class="w-10 h-10 bg-red-600 rounded-full flex items-center justify-center hover:bg-red-700 transition-colors"> <i class="fab fa-instagram"></i> </a>
+     </div>
+    </div>
+    <div>
+     <h3 class="text-lg font-semibold mb-6">Quick Links</h3>
+     <ul class="space-y-3">
+      <li><a href="#home" class="text-gray-300 hover:text-white transition-colors">Home</a></li>
+      <li><a href="#packages" class="text-gray-300 hover:text-white transition-colors">Tour Packages</a></li>
+      <li><a href="#blog" class="text-gray-300 hover:text-white transition-colors">Blog</a></li>
+      <li><a href="#about" class="text-gray-300 hover:text-white transition-colors">About Us</a></li>
+      <li><a href="#contact" class="text-gray-300 hover:text-white transition-colors">Contact</a></li>
+     </ul>
+    </div>
+    <div>
+     <h3 class="text-lg font-semibold mb-6">Policies</h3>
+     <ul class="space-y-3">
+      <li><a href="terms.html" class="text-gray-300 hover:text-white transition-colors">Terms & Conditions</a></li>
+      <li><a href="terms.html" class="text-gray-300 hover:text-white transition-colors">Privacy Policy</a></li>
+      <li><a href="can.html" class="text-gray-300 hover:text-white transition-colors">Cancellation Policy</a></li>
+     </ul>
+    </div>
+   </div>
+   <div class="border-t border-gray-700 mt-12 pt-8 text-center">
+    <p class="text-gray-400">© 2025 <span id="footer-company-name-2">Tripifive</span>. All rights reserved.</p>
+   </div>
+  </div>
+ </footer>
+
+    <script>
+        const menuButton = document.getElementById('menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const closeMenuButton = document.getElementById('close-menu-button');
+
+        menuButton.addEventListener('click', () => {
+            mobileMenu.classList.remove('hidden');
+            document.body.classList.add('overflow-hidden'); // Prevent scrolling body when menu is open
+        });
+
+        closeMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.add('hidden');
+            document.body.classList.remove('overflow-hidden');
+        });
+
+        // Close the menu when a link inside it is clicked (optional but good UX)
+        mobileMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+                document.body.classList.remove('overflow-hidden');
+            });
+        });
+    </script>
+
+</body>
+</html>
